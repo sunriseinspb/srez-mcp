@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "srez": {
+      "url": "https://getsrez.ru/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SREZ_MCP_TOKEN}"
+      }
+    }
+  }
+}

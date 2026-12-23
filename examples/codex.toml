@@ -1,0 +1,3 @@
+[mcp_servers.srez]
+url = "https://getsrez.ru/mcp"
+bearer_token_env_var = "SREZ_MCP_TOKEN"

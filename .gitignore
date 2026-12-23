@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.*
+*.log
+*.local
+*.key
+.mcp.json
+.codex/
+.cursor/
+.claude/
+__pycache__/
+reports/
+secrets/

@@ -1,0 +1,7 @@
+{
+  "workspace_id": "YOUR_WORKSPACE_ID",
+  "panel_version_id": "YOUR_PANEL_VERSION_ID",
+  "experiment_type": "risk_veto",
+  "plain_text": "Замена окна с монтажом за 18 900 ₽. Монтаж только по будням.",
+  "cross_check_enabled": false
+}
